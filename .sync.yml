@@ -23,6 +23,18 @@ Gemfile:
   paths:
     - "/.fixtures.ci.yml"
     - "/.rubocop_todo.yml"
+    # Clojure cdpe-api sources, dev tooling and test fixtures (including
+    # dev-only TLS keys). Only the built files/cdpe-api-aot.jar ships.
+    - "/checkouts/"
+    - "/dev/"
+    - "/dev-resources/"
+    - "/project.clj"
+    - "/src/"
+    - "/target/"
+    - "/test/"
+    # Repo maintenance files
+    - "/CODEOWNERS"
+    - "/RELEASE.md"
 
 spec/spec_helper.rb:
   mock_with: ':rspec'
