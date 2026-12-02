@@ -51,3 +51,12 @@ bolt-debug.log
 /.devcontainer/
 /.fixtures.ci.yml
 /.rubocop_todo.yml
+/checkouts/
+/dev/
+/dev-resources/
+/project.clj
+/src/
+/target/
+/test/
+/CODEOWNERS
+/RELEASE.md

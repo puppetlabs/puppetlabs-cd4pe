@@ -6,7 +6,10 @@ The format is based on [Keep a Changelog](http://keepachangelog.com/)
 and this project adheres to [Semantic Versioning](http://semver.org/).
 
 ## [Unreleased]
-- No unreleased changes
+### Fixed
+- (CDPE-7979) The published module no longer includes development-only files such
+  as `dev-resources/` (including test TLS keys), the Clojure sources and tests,
+  and `project.clj`. They were never used at runtime.
 
 ## [v3.4.1](https://github.com/puppetlabs/puppetlabs-cd4pe/tree/v3.4.1)
 ### Added
